@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Creators</title>
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Digital Creators</h1>
+      <p id="teamMessage">أهلاً بيكم في موقعنا.. ده شغل فريق Digital Creators متجمع في صفحة واحدة.</p>
+      <button type="button" id="toggleBtn" class="hero-btn">اضغط هنا عشان تشوف رسالة الفريق</button>
+    </div>
+  </header>
+
+  <main class="content-wrapper">
+    <div class="cards-grid">
+
+      <section class="card">
+        <span class="card-badge">التصميم</span>
+        <h3>1. فاطمة</h3>
+        <p>شرح مبادئ التصميم (CRAP) بشكل مبسط وعملي.</p>
+        <a href=".html" class="card-link">استكشف الصفحة</a>
+      </section>
+
+      <section class="card">
+        <span class="card-badge">تحليل البيانات </span>
+        <h3>2. بسملة</h3>
+        <p>استبيان وتحليل آراء المستخدمين.</p>
+        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAArg9oVdUOEJRSFVGVlFFN0tYWEFLWjhXQzdOWVpBVy4u" target="_blank" class="card-link primary-link">الاستبيان</a>
+        <a href="https://forms.cloud.microsoft/Pages/AnalysisPage.aspx?AnalyzerToken=dZDVRo6Sx7dz1K8q9XfQxXJna1JRg01k&id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAArg9oVdUOEJRSFVGVlFFN0tYWEFLWjhXQzdOWVpBVy4u" target="_blank" class="card-link">التحليل</a>
+      </section>
+
+      <section class="card">
+        <span class="card-badge">البحث</span>
+        <h3>3. تسنيم</h3>
+        <p>استطلاع لمقارنة محركات البحث.</p>
+        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=lCWgN_ciHEGasVu16Kaq7fGtXBhkFJxEg0rOVs7NaLNUOUVQUjc1S0UwR1g5MTVPMzJTTVNHRVQxNi4u" target="_blank" class="card-link">صفحة الاستطلاع</a>
+        <button type="button" class="card-link" onclick="openImg()">انظر نتيجة الاستطلاع</button>
+      </section>
+
+      <section class="card">
+        <span class="card-badge">الجودة والتطوير</span>
+        <h3>4.جودي</h3>
+        <p>تطبيق دورة PDCA للتحسين.</p>
+        <a href="joudy.pdf" target="_blank" class="card-link">مشاهدة الملف</a>
+      </section>
+
+    </div>
+  </main>
+
+  <div id="imgBox" class="popup" style="display: none;" onclick="closeImg()">
+    <div class="popup-inner" onclick="checkClick(event)">
+      <span class="close-x" onclick="closeImg()">×</span>
+      <img src="photo.jpeg" alt="نتيجة الاستطلاع">
+    </div>
+  </div>
+
+  </footer>
+  <footer class="site-footer">
+  <p class="copyright">© 2026 جميع الحقوق محفوظة</p>
+  <p class="credit">Created by: Zahraa Ashraf | Supervised by Ms. Fatma Mohamed</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
